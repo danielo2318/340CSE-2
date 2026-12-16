@@ -1,0 +1,28 @@
+{
+  "name": "340cse-2",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/danielo2318/340CSE-2#readme",
+  "bugs": {
+    "url": "https://github.com/danielo2318/340CSE-2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielo2318/340CSE-2.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
